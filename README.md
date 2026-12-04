@@ -10,11 +10,12 @@ This repository is intended for **technology demonstration, academic research, t
 
 The following video demonstrates the scanning and reconstruction workflow of IPSG Vision using **previously acquired offline stereo image data**.
 
+https://github.com/user-attachments/assets/1b68e52f-68a9-4c44-94d2-9c1554cdc6dd
+
 The demonstration includes laser stripe extraction, multi-line laser correspondence, stereo 3D reconstruction, point cloud registration and fusion, and interactive 3D visualization.
 
 Please note that this demonstration is based on offline data processing rather than live hardware acquisition.
 
-<!-- Insert the scanning demonstration video here. -->
 
 ## 2. Technical Features
 
